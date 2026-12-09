@@ -1,0 +1,26 @@
+{
+  "name": "mcp-meta-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency stdio MCP server for auditing live URLs, OpenGraph/Twitter/Discord meta tags, JSON-LD, and robots/sitemap.",
+  "type": "module",
+  "main": "./src/server.js",
+  "bin": {
+    "mcp-meta-audit": "./bin/mcp-meta-audit.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "seo",
+    "opengraph",
+    "ai-agents",
+    "nextjs",
+    "cli"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
